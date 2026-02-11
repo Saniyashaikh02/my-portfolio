@@ -7,13 +7,13 @@ const projects = [
     title: "Portfolio Website",
     desc: "Personal portfolio showcasing skills, projects, and smooth UI animations.",
     image: "/projects/portfolio.png",
-    tech: ["Next.js", "TypeScript", "Tailwind"],
+    tech: ["HTML", "CSS", "JS"],
   },
   {
     title: "Doctor Appointment Booking System",
     desc: "Web app for booking doctor appointments and managing schedules.",
     image: "/projects/doctor.png",
-    tech: ["React", "Node.js", "MongoDB"],
+    tech: ["HTML,CSS", "JS", "Django"],
   },
   {
     title: "AI-powered Assistant for Farmers",

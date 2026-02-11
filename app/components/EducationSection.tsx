@@ -51,11 +51,11 @@ export default function EducationSection() {
             </h3>
 
             <p style={{ color: "#2dd4bf", fontWeight: 500 }}>
-              Your College / University Name
+              Dnyaan prasad Global University (DPGU)
             </p>
 
             <p style={{ color: "#9ca3af", fontSize: "14px" }}>
-              2023 – 2025 • Your City, India
+              2023 – 2025 • pune, India
             </p>
 
             <p

@@ -27,8 +27,7 @@ export default function AboutSection() {
           </h1>
 
           <p style={{ marginBottom: "20px", color: "#9ca3af" }}>
-            Passionate about building innovative solutions at the intersection of
-            modern web technologies and user-focused design.
+            I’m a passionate Web Developer and Cloud Computing enthusiast who loves building scalable, high-performance digital solutions. I specialize in creating responsive, user-friendly web applications and deploying them on secure, cloud-based infrastructures.
           </p>
 
           <p style={{ marginBottom: "20px" }}>
@@ -36,13 +35,11 @@ export default function AboutSection() {
             <span style={{ color: "#5eead4", fontWeight: 600 }}>
               Saniya Shaikh
             </span>
-            , a tech enthusiast who enjoys creating clean, responsive, and
-            visually engaging web applications.
+            I’m always excited to work on projects that challenge me and allow me to grow as a developer while delivering meaningful value to users and businesses.
           </p>
 
           <p style={{ marginBottom: "20px" }}>
-            I’m deeply interested in frontend development, UI/UX design, and
-            emerging technologies.
+           
           </p>
 
           <p>
@@ -73,7 +70,7 @@ export default function AboutSection() {
               }}
             >
               <Image
-                src="/profile.png"
+                src="/profile-new.png"
                 alt="Saniya Shaikh"
                 width={280}
                 height={280}

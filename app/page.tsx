@@ -19,7 +19,7 @@ import LeftSocials from "./components/LeftSocials";
 
 export default function Home() {
   const [text] = useTypewriter({
-    words: ["Tech Enthusiast", "Frontend Developer", "Problem Solver"],
+    words: ["Tech Enthusiast", "Web Developer", "Problem Solver","Cloud Computing"],
     loop: true,
     delaySpeed: 2000,
     typeSpeed: 80,

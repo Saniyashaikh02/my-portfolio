@@ -7,6 +7,11 @@
   padding: 0;
   box-sizing: border-box;
 }
+/* 🔥 FIX HOME SECTION GOING UNDER NAVBAR */
+#home {
+  padding-top: 200px !important; /* navbar + safe space */
+}
+
 
 html,
 body {
@@ -48,4 +53,25 @@ ul {
   color: black;
   transform: scale(1.1);
 }
+/* 🔥 REMOVE ALL DEFAULT SPACING */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 🔥 FIX SECTION SPACING ISSUE */
+section {
+  min-height: auto !important;
+  margin: 0 !important;
+  padding-top: 48px !important;
+  padding-bottom: 48px !important;
+}
+
+/* 🔥 FIX SCROLL OFFSET (NAVBAR ISSUE) */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px; /* navbar height */
+}
+
 
